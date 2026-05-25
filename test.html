@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TestBridge Presentation</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: white;
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 60px 40px;
+      text-align: center;
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+    }
+
+    header h1 {
+      font-size: 60px;
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+
+    header p {
+      max-width: 900px;
+      margin: auto;
+      font-size: 20px;
+      color: #cbd5e1;
+    }
+
+    nav {
+      background: #111827;
+      padding: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 70px 50px;
+      border-bottom: 1px solid #1e293b;
+    }
+
+    h2 {
+      font-size: 42px;
+      margin-bottom: 30px;
+      color: #38bdf8;
+    }
+
+    h3 {
+      margin-top: 30px;
+      margin-bottom: 15px;
+      color: #f8fafc;
+    }
+
+    p, li {
+      color: #cbd5e1;
+      font-size: 18px;
+    }
+
+    ul {
+      margin-left: 25px;
+      margin-top: 15px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .diagram {
+      background: #111827;
+      padding: 30px;
+      margin-top: 30px;
+      border-radius: 16px;
+      overflow-x: auto;
+    }
+
+    .flow {
+      text-align: center;
+      font-size: 20px;
+      line-height: 2.2;
+      color: #f8fafc;
+    }
+
+    canvas {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>TESTBRIDGE</h1>
+  <p>
+    AI-Powered Educational Examination & Digital Learning Platform integrating
+    IELTS preparation, TOPIK preparation, online examinations, digital libraries,
+    analytics systems, cloud deployment, and intelligent educational technologies.
+  </p>
+</header>
+
+<nav>
+  <a href="#overview">Overview</a>
+  <a href="#scope">Scope</a>
+  <a href="#architecture">Architecture</a>
+  <a href="#ai">AI</a>
+  <a href="#database">Database</a>
+  <a href="#security">Security</a>
+  <a href="#diagrams">Diagrams</a>
+  <a href="#charts">Charts</a>
+</nav>
+
+<section id="overview">
+  <h2>Project Overview</h2>
+  <p>
+    TestBridge is a scalable educational ecosystem designed to modernize digital learning,
+    online testing, AI-assisted education, and cloud-based academic management systems.
+    The platform combines secure online examinations, analytics dashboards, AI learning
+    recommendations, and digital educational resources into one intelligent environment.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Frontend</h3>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Bootstrap</li>
+        <li>Chart.js</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Backend</h3>
+      <ul>
+        <li>Python</li>
+        <li>Django</li>
+        <li>Django REST Framework</li>
+        <li>Gunicorn</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Database</h3>
+      <ul>
+        <li>PostgreSQL</li>
+        <li>Relational Data Models</li>
+        <li>Analytics Storage</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Cloud Infrastructure</h3>
+      <ul>
+        <li>VPS Hosting</li>
+        <li>Nginx</li>
+        <li>SSL/HTTPS</li>
+        <li>REST APIs</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="scope">
+  <h2>Product Scope</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Student System</h3>
+      <ul>
+        <li>Online Tests</li>
+        <li>IELTS Practice</li>
+        <li>TOPIK Practice</li>
+        <li>Analytics Dashboard</li>
+        <li>Digital Library</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Teacher System</h3>
+      <ul>
+        <li>Create Tests</li>
+        <li>Manage Questions</li>
+        <li>Track Students</li>
+        <li>Analyze Results</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Admin Panel</h3>
+      <ul>
+        <li>User Management</li>
+        <li>Role Management</li>
+        <li>Security Monitoring</li>
+        <li>Content Control</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="architecture">
+  <h2>System Architecture</h2>
+
+  <div class="diagram">
+    <div class="flow">
+      Client Browser<br>
+      ↓<br>
+      Frontend Interface<br>
+      ↓<br>
+      Django Backend API<br>
+      ↓<br>
+      PostgreSQL Database<br>
+      ↓<br>
+      AI Recommendation Engine<br>
+      ↓<br>
+      Cloud VPS Infrastructure
+    </div>
+  </div>
+
+  <h3>Architecture Description</h3>
+  <p>
+    The system follows a layered architecture where the frontend communicates with
+    backend APIs developed in Django. The backend processes authentication, business logic,
+    AI integrations, and database interactions. PostgreSQL stores structured educational data,
+    while cloud infrastructure ensures scalability and availability.
+  </p>
+</section>
+
+<section id="ai">
+  <h2>Artificial Intelligence Integration</h2>
+
+  <p>
+    TestBridge integrates Artificial Intelligence technologies to improve learning quality,
+    automate educational analysis, and provide personalized recommendations.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>AI Features</h3>
+      <ul>
+        <li>Adaptive Learning</li>
+        <li>Weakness Detection</li>
+        <li>Smart Recommendations</li>
+        <li>Performance Prediction</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>AI Technologies</h3>
+      <ul>
+        <li>OpenAI API</li>
+        <li>NLP Processing</li>
+        <li>Recommendation Systems</li>
+        <li>Analytics Algorithms</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="database">
+  <h2>Database Design</h2>
+
+  <div class="diagram">
+    <div class="flow">
+      USERS
+      ↓
+      TESTS
+      ↓
+      QUESTIONS
+      ↓
+      RESULTS
+      ↓
+      ANALYTICS
+      ↓
+      AI RECOMMENDATIONS
+    </div>
+  </div>
+
+  <p>
+    PostgreSQL is used as the primary relational database management system.
+    The database architecture supports scalable educational data processing,
+    user management, result analytics, and AI-generated learning insights.
+  </p>
+</section>
+
+<section>
+  <h2>IELTS & TOPIK Modules</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>IELTS Module</h3>
+      <ul>
+        <li>Reading Practice</li>
+        <li>Listening Exercises</li>
+        <li>Writing Evaluation</li>
+        <li>Speaking Preparation</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>TOPIK Module</h3>
+      <ul>
+        <li>Korean Vocabulary</li>
+        <li>Grammar Practice</li>
+        <li>Listening Tests</li>
+        <li>Mock Examinations</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Digital Library System</h2>
+
+  <p>
+    The integrated digital library allows students and teachers to access educational books,
+    magazines, newspapers, and academic resources. The system supports searching, categorization,
+    bookmarking, and reading history tracking.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Library Features</h3>
+      <ul>
+        <li>Books</li>
+        <li>Magazines</li>
+        <li>Newspapers</li>
+        <li>Research Materials</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Search & Filters</h3>
+      <ul>
+        <li>Category Filtering</li>
+        <li>Keyword Search</li>
+        <li>Reading History</li>
+        <li>Bookmarks</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="security">
+  <h2>Security & Safety</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Security Features</h3>
+      <ul>
+        <li>JWT Authentication</li>
+        <li>Password Hashing</li>
+        <li>HTTPS Encryption</li>
+        <li>CSRF Protection</li>
+        <li>XSS Protection</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Safety Features</h3>
+      <ul>
+        <li>Data Backup</li>
+        <li>Session Protection</li>
+        <li>Role-based Access</li>
+        <li>Cloud Monitoring</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="diagrams">
+  <h2>System Diagrams</h2>
+
+  <h3>Use Case Diagram</h3>
+  <div class="diagram">
+    <div class="flow">
+      STUDENT → Take Test → View Results → Read Books
+      <br><br>
+      TEACHER → Create Tests → Manage Questions
+      <br><br>
+      ADMIN → Manage Users → Monitor System
+    </div>
+  </div>
+
+  <h3>Activity Diagram</h3>
+  <div class="diagram">
+    <div class="flow">
+      Login → Select Module → Start Test → Submit Answers → Receive Analytics
+    </div>
+  </div>
+
+  <h3>Implementation Diagram</h3>
+  <div class="diagram">
+    <div class="flow">
+      Browser → Nginx → Gunicorn → Django → PostgreSQL
+    </div>
+  </div>
+</section>
+
+<section id="charts">
+  <h2>Analytics Charts</h2>
+
+  <canvas id="performanceChart"></canvas>
+  <canvas id="usageChart"></canvas>
+</section>
+
+<section>
+  <h2>Functional Requirements</h2>
+
+  <ul>
+    <li>User authentication and authorization</li>
+    <li>Test creation and management</li>
+    <li>AI-powered recommendation system</li>
+    <li>Digital library access</li>
+    <li>Analytics dashboard</li>
+    <li>Cloud deployment support</li>
+  </ul>
+
+  <h2 style="margin-top:40px;">Non-Functional Requirements</h2>
+
+  <ul>
+    <li>Scalability</li>
+    <li>Security</li>
+    <li>Availability</li>
+    <li>Performance optimization</li>
+    <li>Maintainability</li>
+    <li>Responsive UI</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Future Improvements</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Future Features</h3>
+      <ul>
+        <li>Mobile Applications</li>
+        <li>AI Voice Assistants</li>
+        <li>Real-time Proctoring</li>
+        <li>Video Conferencing</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Scalability</h3>
+      <ul>
+        <li>Microservices</li>
+        <li>Kubernetes</li>
+        <li>Docker Containers</li>
+        <li>Cloud AI Services</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>TestBridge — AI-Powered Educational Ecosystem | Developed by Asadbek Kodirov</p>
+  <a href="https://alpha7.uz/project/test_bridge/">TestBridge</a>
+</footer>
+
+
+<script>
+  const ctx1 = document.getElementById('performanceChart');
+
+  new Chart(ctx1, {
+    type: 'bar',
+    data: {
+      labels: ['IELTS', 'TOPIK', 'Library', 'Analytics', 'AI System'],
+      datasets: [{
+        label: 'System Performance',
+        data: [90, 85, 80, 95, 92],
+        backgroundColor: [
+          '#38bdf8',
+          '#0ea5e9',
+          '#0284c7',
+          '#7dd3fc',
+          '#0369a1'
+        ]
+      }]
+    }
+  });
+
+  const ctx2 = document.getElementById('usageChart');
+
+  new Chart(ctx2, {
+    type: 'pie',
+    data: {
+      labels: ['Students', 'Teachers', 'Admins'],
+      datasets: [{
+        data: [75, 20, 5],
+        backgroundColor: [
+          '#38bdf8',
+          '#0ea5e9',
+          '#0369a1'
+        ]
+      }]
+    }
+  });
+</script>
+
+</body>
+</html>
